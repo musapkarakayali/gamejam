@@ -1,6 +1,6 @@
 # JamBase · BAÜN Game Jam
 
-[Canlı demoyu aç](https://202313709006-gamejam.vercel.app/) · [Kurulum](#kurulum) · [Puanlama ve seçim](#başvuru-puanlama-ve-seçim)
+[Canlı demoyu aç](https://gamejam-musap.vercel.app/) · [Kurulum](#kurulum) · [Puanlama ve seçim](#başvuru-puanlama-ve-seçim)
 
 JamBase, bir Game Jam etkinliğinde öğrencinin başvurusundan organizatörün asil ve yedek listelerini oluşturmasına kadar olan süreci gösterir. Öğrenciler görevleri tamamlayarak XP kazanır. Oyun puanları aday sıralamasını etkilemez.
 
