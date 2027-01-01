@@ -42,7 +42,7 @@ npm run preview:demo
 - **Arayüz** React, TypeScript ve Vite kullanır. `src/api.ts` istekleri çalışma moduna göre yönlendirir.
 - **Canlı demo** için `demo/engine.mjs` tarayıcıda SQL.js çalıştırır. GitHub proje sorguları tarayıcıdan yapılır.
 - **Yerel sunucu** için `server.mjs` HTTP isteklerini, `store.mjs` SQLite işlemlerini yönetir. İlk çalıştırmada üç örnek etkinlik ve sentetik adaylar oluşturulur.
-- **Vercel** için üretim dalı `main` olarak kullanılır. `vercel.json` içindeki `npm run build:demo` komutu `showcase/` dizinini üretir. Yerel sunucu, parola dosyası ve veritabanı yayımlanmaz.
+- **Vercel** üzerindeki `gamejam` projesi GitHub’a bağlıdır. `main` dalına gönderilen değişiklikler otomatik olarak derlenir ve başarılı derlemeler [canlı demoda](https://gamejam-musap.vercel.app/) yayımlanır. `vercel.json` içindeki `npm run build:demo` komutu `showcase/` dizinini üretir. Yerel sunucu, parola dosyası ve veritabanı yayımlanmaz.
 
 ## Yerel sunucuda deneme
 
