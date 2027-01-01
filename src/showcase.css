@@ -1,0 +1,65 @@
+.demo-strip {
+  background: #24203f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4%;
+  gap: 8px;
+  color: #ede9ff;
+  font-size: 13px;
+  border-bottom: 1px solid #393354;
+}
+.demo-strip strong {
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  background: #ffdf78;
+  color: #231c42;
+  padding: 5px 8px;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+.demo-strip button {
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  gap: 6px;
+}
+.demo-strip button[aria-pressed="true"] {
+  background: #674ae1;
+  color: white;
+}
+.demo-strip button:hover {
+  color: #ffdf78;
+}
+.demo-strip small {
+  font-size: 12px;
+  color: #cbc3e6;
+  margin-left: 4vw;
+}
+body:has(.demo-strip) aside {
+  top: 50px;
+}
+@media (max-width: 860px) {
+  .demo-strip small {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .demo-strip {
+    gap: 2px;
+    padding: 8px 1%;
+  }
+  .demo-strip button {
+    padding: 8px 6px;
+    font-size: 12px;
+  }
+  .demo-strip span,
+  .demo-strip button:not(:last-child) svg {
+    display: none;
+  }
+  .demo-strip strong {
+    margin-right: 1px;
+    padding: 5px;
+    font-size: 9px;
+  }
+}

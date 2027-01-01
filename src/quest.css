@@ -1,0 +1,569 @@
+.quest {
+  margin-top: 26px;
+  --stroke: #393351;
+  --gold: #ffdb72;
+  --green: #73f1c4;
+}
+.world {
+  position: relative;
+  isolation: isolate;
+  min-height: 224px;
+  padding: 32px 3.6%;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  border: 1px solid #654bad;
+  background: #292051;
+}
+.world > canvas,
+.mist {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+}
+.mist {
+  background: linear-gradient(
+    90deg,
+    #1d184cf7 0%,
+    #36237bd9 30%,
+    transparent 69%
+  );
+}
+.identity,
+.xp,
+.xp strong,
+.bio,
+.quest .status-btn,
+.board-title,
+.board-title h2,
+.slot,
+.mission,
+.mission b,
+.pairs-info,
+.prize {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.identity {
+  gap: 27px;
+  min-width: 0;
+}
+.who {
+  width: clamp(280px, 26vw, 370px);
+  min-width: 0;
+}
+.portrait {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(#352272, #7361cb);
+  width: 115px;
+  height: 115px;
+  border: 3px solid #aa96ff;
+  border-radius: 30px;
+  box-shadow:
+    0 6px #1c1444,
+    inset 0 0 0 5px #473790;
+  flex-shrink: 0;
+}
+.portrait canvas,
+.personas canvas {
+  width: 80px;
+  height: 65px;
+  position: static;
+  filter: drop-shadow(0 5px 0 #130e3c55);
+}
+.portrait svg {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  background: #ffdf7b;
+  color: #28184e;
+  padding: 5px;
+  border-radius: 9px;
+  outline: 3px solid #34256c;
+}
+.eyebrow {
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 1.45px;
+  text-transform: none;
+  color: #d9cfff;
+}
+.who h1 {
+  margin: 6px 0;
+  font-size: clamp(28px, 3vw, 42px);
+  letter-spacing: -1.8px;
+}
+.who,
+.quest .pop,
+.slot,
+.mission {
+  overflow-wrap: anywhere;
+}
+.bio {
+  font-size: 14px;
+  color: #ede9ff;
+  gap: 6px;
+}
+.bio svg {
+  margin-left: 9px;
+}
+.xp {
+  justify-content: space-between;
+  font-size: 12px;
+  margin: 21px 0 8px;
+}
+.xp strong {
+  color: var(--gold);
+  gap: 4px;
+}
+.meter {
+  background: #140f3a9e;
+  height: 10px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.meter div {
+  height: 100%;
+  background: repeating-linear-gradient(
+    90deg,
+    #ffda63 0 20px,
+    #c99846 20px 22px
+  );
+  transition: width 0.4s;
+}
+.quest .status-btn {
+  position: absolute;
+  bottom: 19px;
+  right: 21px;
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: #151233eb;
+  border: 1px solid #ffffff40;
+  color: white;
+  font-size: 13px;
+}
+.lamp {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #63efb6;
+  box-shadow: 0 0 10px #63efb67a;
+}
+.lamp.waiting {
+  background: #ffce68;
+}
+.lamp.declined {
+  background: #ff809c;
+}
+.quest-layout,
+.rail {
+  display: grid;
+  gap: 21px;
+}
+.quest-layout {
+  grid-template-columns: minmax(0, 1.46fr) minmax(340px, 1fr);
+  margin-top: 22px;
+  align-items: start;
+}
+.board,
+.quest dialog {
+  background: linear-gradient(145deg, #211e3c, #19182f);
+  border: 1px solid var(--stroke);
+  border-radius: 19px;
+  padding: 23px;
+  min-width: 0;
+}
+.board-title,
+.pairs-info {
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+.board-title h2 {
+  font-size: 19px;
+}
+.board-title h2 svg {
+  color: #bca6ff;
+  width: 21px;
+}
+.rail .board:first-child h2 svg {
+  color: var(--gold);
+}
+.board-title span,
+.board-title button {
+  font-size: 12px;
+  color: #c4b7f9;
+  gap: 4px;
+}
+.mission {
+  width: 100%;
+  padding: 14px 0;
+  text-align: left;
+  gap: 15px;
+  border-top: 1px solid #ffffff12;
+}
+.quest .mission:hover,
+.arcade .quest button:hover {
+  color: white;
+}
+.mission:hover div {
+  color: var(--gold);
+}
+.mission > svg {
+  color: #a29abf;
+}
+.mission div,
+.slot > div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+.quest p {
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.45;
+}
+.m0 {
+  --color: #6ae5bc;
+}
+.m1 {
+  --color: #ff91bd;
+}
+.m2 {
+  --color: #93bcff;
+}
+.m3 {
+  --color: #72e4ff;
+}
+.m4 {
+  --color: #ffcd64;
+}
+.symbol,
+.badges button {
+  display: grid;
+  place-items: center;
+  color: var(--color);
+  background: color-mix(in srgb, var(--color) 12%, #1b1833);
+  border: 1px solid color-mix(in srgb, var(--color) 26%, transparent);
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  border-radius: 14px;
+}
+.mission b {
+  font: 700 12px Inter;
+  color: #ffda75;
+  gap: 4px;
+  white-space: nowrap;
+}
+.mission .earned {
+  color: var(--green);
+}
+.footnote {
+  font-size: 11.5px;
+  color: #aba4c7;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+.badges,
+.personas {
+  display: flex;
+  justify-content: space-between;
+  gap: 7px;
+}
+.badges button {
+  width: 17%;
+  height: auto;
+  aspect-ratio: 1;
+  position: relative;
+  border-radius: 50%;
+  color: #9893ae;
+  border: 2px dashed #524b6f;
+  background: #2d2946;
+}
+.badges button > svg + svg {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  background: #1b1935;
+  outline: 3px solid #1b1935;
+  border-radius: 5px;
+}
+.badges .unlocked {
+  color: var(--color);
+  background: color-mix(in srgb, var(--color) 20%, #1f173f);
+  border: 2px solid var(--color);
+  box-shadow:
+    inset 0 0 0 4px #1f1938,
+    0 0 16px #b79aff23;
+}
+.unlocked svg {
+  filter: drop-shadow(0 0 5px currentColor);
+}
+.slot {
+  gap: 13px;
+  font-size: 13px;
+  padding: 13px 0;
+  border-top: 1px solid #ffffff12;
+}
+.slot:last-child {
+  padding-bottom: 0;
+}
+.slot button {
+  color: #b3aace;
+  padding: 6px;
+}
+.slot button[aria-pressed="true"] {
+  color: var(--gold);
+}
+.stamp {
+  background: #373058;
+  color: #d2c4ff;
+  border-radius: 11px;
+  width: 48px;
+  text-align: center;
+  font: bold 17px Inter;
+  padding: 6px;
+}
+.stamp small {
+  display: block;
+  color: inherit;
+  font-size: 10px;
+}
+.quest dialog {
+  color: #fff;
+  width: min(92vw, 580px);
+  padding: 0;
+  max-height: 92dvh;
+}
+.quest dialog::backdrop {
+  background: #08061ccf;
+  backdrop-filter: blur(6px);
+}
+.pop {
+  padding: 24px;
+}
+.pop > p {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.personas button {
+  flex-direction: column;
+  background: #322b55;
+  flex: 1;
+  border-radius: 13px;
+  padding: 20px 5px;
+}
+.personas button[aria-pressed="true"] {
+  outline: 2px solid var(--gold);
+}
+.personas canvas {
+  width: 56px;
+  height: 45px;
+}
+.pairs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.pairs button {
+  aspect-ratio: 1.15;
+  background: linear-gradient(45deg, #483394, #7665cc);
+  border: 2px solid #9481eb;
+  box-shadow: 0 4px #2d2260;
+  justify-content: center;
+  border-radius: 13px;
+  font: 700 26px monospace;
+  color: #e2d8ff;
+}
+.pairs .turned,
+.pairs .solved {
+  background: #32284d;
+}
+.pairs .solved {
+  border-color: #58cfa4;
+  box-shadow: none;
+}
+.pairs-info {
+  font-size: 13px;
+  color: #d5cafa;
+}
+.prize,
+.recheck {
+  margin-top: 20px;
+  color: var(--gold);
+  font-size: 13px;
+}
+.quest .track canvas {
+  position: absolute;
+}
+@media (max-width: 910px) {
+  .quest-layout {
+    grid-template-columns: 1fr;
+  }
+  .rail {
+    grid-template-columns: 1fr 1.3fr;
+    align-items: start;
+  }
+  .world {
+    padding-bottom: 68px;
+  }
+  .quest .status-btn {
+    left: 4%;
+    right: auto;
+    bottom: 14px;
+  }
+  .world > canvas {
+    width: 115%;
+    left: -10%;
+  }
+}
+@media (max-width: 680px) {
+  .quest {
+    margin-top: 15px;
+  }
+  .quest-layout,
+  .rail {
+    gap: 14px;
+  }
+  .rail {
+    grid-template-columns: 1fr;
+  }
+  .world {
+    padding: 20px 15px 65px;
+    min-height: 208px;
+  }
+  .world > canvas {
+    width: 165%;
+    left: -48%;
+  }
+  .mist {
+    background: linear-gradient(90deg, #1b114df7, #2e186bab 60%, #28146440);
+  }
+  .portrait {
+    width: 70px;
+    height: 70px;
+    border-radius: 19px;
+  }
+  .portrait canvas {
+    width: 48px;
+    height: 39px;
+  }
+  .portrait svg {
+    width: 21px;
+    height: 21px;
+    padding: 4px;
+  }
+  .identity {
+    gap: 14px;
+    width: 100%;
+  }
+  .who {
+    flex: 1;
+  }
+  .who h1 {
+    font-size: 25px;
+    letter-spacing: -1px;
+  }
+  .eyebrow {
+    font-size: 9px;
+    letter-spacing: 0.7px;
+  }
+  .xp {
+    margin-top: 12px;
+    font-size: 11px;
+  }
+  .bio {
+    font-size: 12px;
+  }
+  .board,
+  .pop {
+    padding: 16px;
+  }
+  .board-title h2 {
+    font-size: 16px;
+    gap: 6px;
+  }
+  .board-title span {
+    font-size: 11px;
+  }
+  .mission {
+    gap: 10px;
+    font-size: 13px;
+  }
+  .symbol {
+    width: 36px;
+    height: 39px;
+    border-radius: 10px;
+  }
+  .mission b,
+  .quest p {
+    font-size: 11px;
+  }
+  .mission > svg {
+    display: none;
+  }
+  .prize {
+    font-size: 12px;
+  }
+  .quest .machine .hint {
+    font-size: 10px;
+    padding: 10px;
+  }
+  .quest .machine .hud {
+    font-size: 11px;
+    padding: 8px;
+  }
+  .quest .hud svg {
+    width: 14px;
+  }
+  .quest .hud div:last-of-type {
+    font-size: 10px;
+  }
+  .quest .track {
+    aspect-ratio: 1.8;
+  }
+}
+.xp-toast {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  position: fixed;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  white-space: nowrap;
+  background: #ffda6d;
+  color: #261b42;
+  box-shadow: 0 5px #413570;
+  padding: 12px 17px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: bold;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .xp-toast,
+  .unlocked,
+  .solved svg,
+  .prize svg {
+    animation: pop-in 0.35s ease-out;
+  }
+  @keyframes pop-in {
+    0% {
+      scale: 0.8;
+      opacity: 0;
+    }
+    70% {
+      scale: 1.08;
+    }
+    100% {
+      scale: 1;
+      opacity: 1;
+    }
+  }
+}

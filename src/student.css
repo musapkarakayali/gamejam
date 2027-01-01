@@ -1,0 +1,102 @@
+.arcade .login {
+  max-width: 430px;
+  margin: 7vh auto;
+  display: grid;
+  gap: 15px;
+}
+.login canvas {
+  position: static;
+  width: 48px;
+  height: 39px;
+  flex-shrink: 0;
+}
+.arcade .login a,
+.arcade .entry .follow {
+  color: #5330bf;
+  justify-content: center;
+  font-size: 14px;
+  margin-top: 14px;
+}
+.arcade .login form {
+  margin: 0;
+}
+.arc-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.arcade .arc-nav a:first-child,
+.arcade .entry a.portal {
+  background: #ffdc69;
+  color: #241942;
+  padding: 11px 15px;
+  border-radius: 10px;
+  justify-content: center;
+}
+.passcode {
+  font: bold 16px monospace;
+  background: #ede7ff;
+  display: block;
+  text-align: center;
+  overflow-wrap: anywhere;
+  padding: 12px;
+  border-radius: 9px;
+  user-select: all;
+}
+@media (max-width: 600px) {
+  .arcade header {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .arc-nav {
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 10px;
+  }
+  .arcade .arc-nav a:first-child {
+    padding: 8px;
+  }
+}
+.dev-access {
+  display: grid;
+  gap: 9px;
+  border-top: 1px solid #dad5eb;
+  padding-top: 16px;
+  margin-top: 3px;
+}
+.dev-access h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: #4b3491;
+  font-size: 16px;
+}
+.arcade .dev-access p {
+  margin: 0 0 4px;
+}
+.arcade .dev-access button {
+  justify-content: flex-start;
+  background: #ece6ff;
+  color: #3e267b;
+  box-shadow: none;
+  border: 1px solid #d8cdfd;
+  padding: 11px 12px;
+  font-size: 13px;
+  text-align: left;
+}
+.arcade .dev-access button:hover {
+  background: #e4dbff;
+  color: #43208f;
+  filter: none;
+}
+.dev-access button svg {
+  margin-left: auto;
+}
+.dev-access button canvas {
+  width: 24px;
+  height: 20px;
+}
+.arcade .login:has(.dev-access) {
+  margin: 3vh auto;
+}

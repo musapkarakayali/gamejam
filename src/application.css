@@ -1,0 +1,138 @@
+.apply-flow,
+.apply-flow [data-step]:not([hidden]) {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.apply-flow label,
+.apply-flow input,
+.apply-flow select {
+  min-width: 0;
+  width: 100%;
+}
+.apply-flow .stepper,
+.flow-actions,
+.half,
+.dossier > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.apply-flow .half {
+  flex-wrap: nowrap;
+}
+.stepper span {
+  font-size: 12px;
+  font-weight: bold;
+  color: #766e86;
+  flex: 1;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #dfdcea;
+  white-space: nowrap;
+}
+.stepper .reached {
+  color: #633cd1;
+  border-color: #764ae8;
+}
+.apply-flow .tryout {
+  display: flex;
+  align-items: center;
+  line-height: 1.4;
+  font-weight: 400;
+}
+.apply-flow .tryout input {
+  width: 16px;
+  height: 16px;
+  accent-color: #6740d8;
+  flex-shrink: 0;
+}
+.apply-flow input[type="file"] {
+  padding: 9px;
+  font-size: 12px;
+}
+.apply-flow input::file-selector-button {
+  background: #eee8ff;
+  color: #5c37b8;
+  padding: 8px;
+  border: 0;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.apply-flow details label {
+  margin-top: 12px;
+}
+.apply-flow summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: #5e3ab5;
+}
+.apply-flow textarea {
+  font: inherit;
+  font-weight: 400;
+  border: 1px solid #ddd9e5;
+  border-radius: 8px;
+  resize: vertical;
+  padding: 8px;
+  max-width: 100%;
+}
+.flow-actions button[type="submit"] {
+  flex: 1;
+}
+.entry .apply-flow .sample,
+.entry .flow-actions button[type="button"],
+.dossier button {
+  color: #523a9f;
+  background: #eee9ff;
+  padding: 11px;
+  box-shadow: none;
+  font-size: 13px;
+  border-radius: 9px;
+}
+.apply-flow small {
+  text-align: center;
+  line-height: 1.5;
+}
+.dossier {
+  margin: 14px 0;
+  overflow-wrap: anywhere;
+}
+.dossier dl {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 9px;
+  font-size: 13px;
+}
+.dossier dd {
+  margin: 0;
+  white-space: pre-wrap;
+}
+.dossier dt {
+  color: #736d82;
+}
+.dossier > div {
+  margin-top: 10px;
+}
+.dossier a {
+  padding: 6px 0;
+  color: #543ac3;
+}
+.entry .apply-flow .sample:hover,
+.entry .flow-actions button[type="button"]:hover {
+  color: #492c93;
+}
+.sources,
+.sources label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.sources {
+  justify-content: space-between;
+}
+.sources input {
+  accent-color: #6841dc;
+}

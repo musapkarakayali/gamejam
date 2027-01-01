@@ -1,0 +1,190 @@
+.scorecard,
+.weights,
+.repos {
+  background: #f6f5ff;
+  border-radius: 13px;
+  padding: 16px;
+  margin-block: 16px;
+  gap: 10px;
+}
+.scorecard h3,
+.rank h3 {
+  margin: 0;
+  font-size: 15px;
+}
+.scorecard header strong,
+.rank-block strong {
+  color: #603ed5;
+}
+.scorecard label {
+  display: grid;
+  grid-template-columns: 1fr 44px 72px;
+  align-items: center;
+}
+.scorecard label span {
+  font-size: 12px;
+  color: #685f8c;
+}
+.scorecard input {
+  background: white;
+  padding: 8px;
+}
+.scorecard textarea {
+  border: 1px solid #dcd9ed;
+  padding: 10px;
+  resize: vertical;
+  min-width: 0;
+  font: 13px Inter;
+  border-radius: 8px;
+}
+[role="dialog"][aria-label="Başvuru detayı"] {
+  width: min(540px, 100%);
+  overflow-wrap: anywhere;
+}
+.repo-list {
+  margin-block: 10px;
+  max-height: 275px;
+  overflow: auto;
+}
+.repo-list a {
+  display: block;
+  background: white;
+  padding: 12px;
+  border-radius: 9px;
+  margin-bottom: 7px;
+}
+.repo-list p {
+  font-weight: 400;
+  font-size: 13px;
+  margin: 6px 0;
+}
+.repo-list small {
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+.review-tabs,
+.publish-bar,
+.rank header,
+.rank-block button {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.review-tabs button {
+  font-size: 13px;
+  border: 1px solid var(--border);
+  background: white;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+.review-tabs button[aria-pressed="true"] {
+  background: #30275a;
+  color: white;
+}
+.weights,
+.category,
+.ranking {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.weights small {
+  grid-column: 1/-1;
+}
+.category button {
+  padding: 16px;
+  text-align: left;
+  display: grid;
+  background: #f8f8fc;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  gap: 7px;
+}
+.category button[aria-pressed="true"] {
+  background: #f1eeff;
+  border-color: #8060f0;
+  color: #5233ba;
+}
+.category strong {
+  font-size: 20px;
+}
+.publish-bar {
+  margin: 17px 0;
+  justify-content: space-between;
+  font-size: 13px;
+}
+.rank-block {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: auto;
+  max-height: 560px;
+  align-self: start;
+}
+.rank-block h3 {
+  position: sticky;
+  top: 0;
+  padding: 13px;
+  background: #e3f9ee;
+  color: #13745c;
+}
+.rank-block:nth-child(2) h3 {
+  background: #fff1dc;
+  color: #995013;
+}
+.rank-block button {
+  padding: 12px;
+  width: 100%;
+  text-align: left;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+}
+.rank-block button span {
+  font-size: 12px;
+  color: var(--muted);
+  width: 24px;
+}
+.rank-block button div {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.rank-block button:hover {
+  background: #f7f6ff;
+}
+.rank-block small {
+  margin-top: 4px;
+  font-weight: 400;
+}
+.rank-block p {
+  padding: 10px;
+}
+.primary:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+@media (max-width: 750px) {
+  .ranking {
+    grid-template-columns: 1fr;
+  }
+  .category button {
+    padding: 10px;
+  }
+  .category strong {
+    font-size: 16px;
+  }
+  .rank-block {
+    max-height: 340px;
+  }
+  .review-tabs button {
+    padding: 10px;
+  }
+  .scorecard {
+    padding: 11px;
+  }
+  .scorecard label {
+    grid-template-columns: 1fr 34px 58px;
+  }
+  .weights {
+    grid-template-columns: 1fr;
+  }
+}

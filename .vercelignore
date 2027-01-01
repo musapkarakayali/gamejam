@@ -1,0 +1,8 @@
+.env*
+*.sqlite*
+node_modules
+.vercel
+dist
+showcase
+tests
+server.mjs
